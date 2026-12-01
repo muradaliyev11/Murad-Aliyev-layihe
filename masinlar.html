@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="az">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maşınlar — Avto Dünya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">🚗 Avto Dünya</a>
+            <ul class="nav-menu">
+                <li><a href="index.html">Ana</a></li>
+                <li><a href="masinlar.html" class="active">Maşınlar</a></li>
+                <li><a href="reyler.html">Rəylər</a></li>
+                <li><a href="elaqe.html">Əlaqə</a></li>
+                <li><a href="giris.html" id="authLink">Giriş</a></li>
+            </ul>
+            <div class="hamburger"><span></span><span></span><span></span></div>
+        </nav>
+    </header>
+
+    <section class="page-title">
+        <h1>Maşınlarımız</h1>
+        <p>Şəkilə klikləyin — böyük görünüş və qiymət açılsın</p>
+    </section>
+
+    <section class="cars">
+        <input type="text" id="search" class="search" placeholder="Model axtar (məs: B, Mer, Toy...)">
+
+        <div class="menu-tabs">
+            <button class="tab-btn active" data-marka="hamisi">Hamısı</button>
+            <button class="tab-btn" data-marka="hyundai">Hyundai</button>
+            <button class="tab-btn" data-marka="bmw">BMW</button>
+            <button class="tab-btn" data-marka="mercedes">Mercedes</button>
+            <button class="tab-btn" data-marka="audi">Audi</button>
+            <button class="tab-btn" data-marka="toyota">Toyota</button>
+            <button class="tab-btn" data-marka="sevimli">❤ Sevimlilər</button>
+        </div>
+
+        <div class="car-grid">
+            <div class="car" data-id="11" data-marka="hyundai" data-ad="Hyundai Sonata">
+                <button class="heart" title="Sevimlilərə əlavə et">♡</button>
+                <img src="./images/sonata.jpeg" alt="Hyundai Elantra">
+                <h3>Hyundai Sonata</h3>
+                <p>2022 · Benzin · 1.6L Turbo· Avtomat</p>
+                <span class="price">36 000 ₼</span>
+            </div>
+            <div class="car" data-id="12" data-marka="hyundai" data-ad="Hyundai Sonata">
+                <button class="heart" title="Sevimlilərə əlavə et">♡</button>
+                <img src="./images/sonata1.jpeg" alt="Hyundai Sonata">
+                <h3>Hyundai Sonata</h3>
+                <p>2021 · Benzin · 2.0L · Avtomat</p>
+                <span class="price">33 000 ₼</span>
+            </div>
+            <div class="car" data-id="1" data-marka="bmw" data-ad="BMW 528">
+                <button class="heart" title="Sevimlilərə əlavə et">♡</button>
+                <img src="./images/BMW.jpeg" alt="BMW 320i">
+                <h3>BMW 528</h3>
+                <p>2020 · Benzin · 2.0L · Avtomat</p>
+                <span class="price">38 000 ₼</span>
+            </div>
+            <div class="car" data-id="2" data-marka="bmw" data-ad="BMW X5">
+                <button class="heart" title="Sevimlilərə əlavə et">♡</button>
+                <img src="./images/bmw1.jpg" alt="BMW X5">
+                <h3>BMW X5</h3>
+                <p>2019 · Dizel · 3.0L · Avtomat</p>
+                <span class="price">62 000 ₼</span>
+            </div>
+            <div class="car" data-id="3" data-marka="bmw" data-ad="BMW M5">
+                <button class="heart" title="Sevimlilərə əlavə et">♡</button>
+                <img src="./images/bmw2.jpeg" alt="BMW M5">
+                <h3>BMW M5</h3>
+                <p>2021 · Benzin · 4.4L · Avtomat</p>
+                <span class="price">125 000 ₼</span>
+            </div>
+            <div class="car" data-id="4" data-marka="mercedes" data-ad="Mercedes C200">
+                <button class="heart" title="Sevimlilərə əlavə et">♡</button>
+                <img src="./images/mercedes1.jpeg" alt="Mercedes C200">
+                <h3>Mercedes E300</h3>
+                <p>2020 · Benzin · 2.0L · Avtomat</p>
+                <span class="price">45 000 ₼</span>
+            </div>
+            <div class="car" data-id="5" data-marka="mercedes" data-ad="Mercedes E300">
+                <button class="heart" title="Sevimlilərə əlavə et">♡</button>
+                <img src="./images/mercedes.jpg" alt="Mercedes E300">
+                <h3>Mercedes S-Class</h3>
+                <p>2019 · Benzin · 2.0L · Avtomat</p>
+                <span class="price">58 000 ₼</span>
+            </div>
+            <div class="car" data-id="6" data-marka="mercedes" data-ad="Mercedes G63">
+                <button class="heart" title="Sevimlilərə əlavə et">♡</button>
+                <img src="./images/mercedes-benz-g63-black-1.jpg" alt="Mercedes G63">
+                <h3>Mercedes G63</h3>
+                <p>2022 · Benzin · 4.0L · Avtomat</p>
+                <span class="price">230 000 ₼</span>
+            </div>
+            <div class="car" data-id="7" data-marka="audi" data-ad="Audi A6">
+                <button class="heart" title="Sevimlilərə əlavə et">♡</button>
+                <img src="./images/audi.jpg" alt="Audi A6">
+                <h3>Audi A6</h3>
+                <p>2020 · Benzin · 2.0L · Avtomat</p>
+                <span class="price">52 000 ₼</span>
+            </div>
+            <div class="car" data-id="8" data-marka="audi" data-ad="Audi Q7">
+                <button class="heart" title="Sevimlilərə əlavə et">♡</button>
+                <img src="./images/audi1.jpg" alt="Audi Q7">
+                <h3>Audi Q7</h3>
+                <p>2021 · Dizel · 3.0L · Avtomat</p>
+                <span class="price">89 000 ₼</span>
+            </div>
+            <div class="car" data-id="9" data-marka="toyota" data-ad="Toyota Camry">
+                <button class="heart" title="Sevimlilərə əlavə et">♡</button>
+                <img src="./images/toyota camry.jpg" alt="Toyota Camry">
+                <h3>Toyota Camry</h3>
+                <p>2021 · Benzin · 2.5L · Avtomat</p>
+                <span class="price">38 000 ₼</span>
+            </div>
+            <div class="car" data-id="10" data-marka="toyota" data-ad="Toyota Land Cruiser">
+                <button class="heart" title="Sevimlilərə əlavə et">♡</button>
+                <img src="./images/toyota.jpg" alt="Toyota Land Cruiser">
+                <h3>Toyota Land Cruiser</h3>
+                <p>2020 · Benzin · 4.0L · Avtomat</p>
+                <span class="price">98 000 ₼</span>
+            </div>
+        </div>
+        <p class="not-found" id="notFound">Maşın tapılmadı</p>
+    </section>
+
+    <footer class="footer">
+        <p>© 2026 Avto Dünya. Bütün hüquqlar qorunur.</p>
+    </footer>
+
+    <button class="back-to-top" id="backToTop">↑</button>
+    <script src="./script.js"></script>
+</body>
+
+</html>

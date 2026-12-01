@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hesab — Avto Dünya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">🚗 Avto Dünya</a>
+            <ul class="nav-menu">
+                <li><a href="index.html">Ana</a></li>
+                <li><a href="masinlar.html">Maşınlar</a></li>
+                <li><a href="reyler.html">Rəylər</a></li>
+                <li><a href="elaqe.html">Əlaqə</a></li>
+                <li><a href="giris.html" id="authLink" class="active">Giriş</a></li>
+            </ul>
+            <div class="hamburger"><span></span><span></span><span></span></div>
+        </nav>
+    </header>
+
+    <section class="page-title">
+        <h1 id="authTitle">Daxil ol</h1>
+        <p id="authSub">Hesabınıza daxil olun</p>
+    </section>
+
+    <section class="auth">
+        <div class="auth-box" id="loggedBox" style="display:none">
+            <h2 id="welcome"></h2>
+            <p>Sevimli maşınlarınızı “Maşınlar” səhifəsində görə bilərsiniz.</p>
+            <button class="btn" id="logoutBtn">Çıxış</button>
+        </div>
+
+        <div id="authForms">
+            <form class="auth-box" id="loginForm" novalidate>
+                <div class="form-group">
+                    <label for="lemail">E-poçt</label>
+                    <input type="email" id="lemail" placeholder="numune@mail.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="lparol">Parol</label>
+                    <input type="password" id="lparol" placeholder="Parolunuz" required>
+                </div>
+                <button type="submit" class="btn">Daxil ol</button>
+                <p class="auth-links">
+                    <a href="#" data-show="forgotForm">Parolu unutmusam</a> ·
+                    <a href="#" data-show="registerForm">Qeydiyyatdan keç</a>
+                </p>
+                <div class="form-message"></div>
+            </form>
+
+            <form class="auth-box" id="registerForm" style="display:none" novalidate>
+                <div class="form-group">
+                    <label for="rad">Ad Soyad</label>
+                    <input type="text" id="rad" placeholder="Adınız və soyadınız" required>
+                </div>
+                <div class="form-group">
+                    <label for="rtel">Telefon</label>
+                    <input type="tel" id="rtel" placeholder="+994 XX XXX XX XX" required>
+                </div>
+                <div class="form-group">
+                    <label for="remail">E-poçt</label>
+                    <input type="email" id="remail" placeholder="numune@mail.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="rparol">Parol (min. 6 simvol)</label>
+                    <input type="password" id="rparol" placeholder="Parol" required>
+                </div>
+                <div class="form-group">
+                    <label for="rparol2">Parolu təkrarla</label>
+                    <input type="password" id="rparol2" placeholder="Parolu təkrar yazın" required>
+                </div>
+                <button type="submit" class="btn">Qeydiyyatdan keç</button>
+                <p class="auth-links"><a href="#" data-show="loginForm">Artıq hesabım var</a></p>
+                <div class="form-message"></div>
+            </form>
+
+            <form class="auth-box" id="forgotForm" style="display:none" novalidate>
+                <div class="form-group">
+                    <label for="femail">Qeydiyyatdakı e-poçt</label>
+                    <input type="email" id="femail" placeholder="numune@mail.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="fparol">Yeni parol</label>
+                    <input type="password" id="fparol" placeholder="Yeni parol (min. 6 simvol)" required>
+                </div>
+                <button type="submit" class="btn">Parolu yenilə</button>
+                <p class="auth-links"><a href="#" data-show="loginForm">Girişə qayıt</a></p>
+                <div class="form-message"></div>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© 2026 Avto Dünya. Bütün hüquqlar qorunur.</p>
+    </footer>
+
+    <button class="back-to-top" id="backToTop">↑</button>
+    <script src="./script.js"></script>
+</body>
+</html>

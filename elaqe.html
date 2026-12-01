@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Əlaqə — Avto Dünya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">🚗 Avto Dünya</a>
+            <ul class="nav-menu">
+                <li><a href="index.html">Ana</a></li>
+                <li><a href="masinlar.html">Maşınlar</a></li>
+                <li><a href="reyler.html">Rəylər</a></li>
+                <li><a href="elaqe.html" class="active">Əlaqə</a></li>
+                <li><a href="giris.html" id="authLink">Giriş</a></li>
+            </ul>
+            <div class="hamburger"><span></span><span></span><span></span></div>
+        </nav>
+    </header>
+
+    <section class="page-title">
+        <h1>Əlaqə</h1>
+        <p>Bizimlə əlaqə saxlayın</p>
+    </section>
+
+    <section class="contact">
+        <div class="contact-grid">
+            <div>
+                <form class="contact-form" id="contactForm" novalidate>
+                    <div class="form-group">
+                        <label for="cad">Adınız</label>
+                        <input type="text" id="cad" placeholder="Adınızı yazın" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="ctel">Telefon</label>
+                        <input type="tel" id="ctel" placeholder="+994 XX XXX XX XX" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cemail">E-poçt</label>
+                        <input type="email" id="cemail" placeholder="numune@mail.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cmesaj">Mesajınız</label>
+                        <textarea id="cmesaj" rows="4" placeholder="Mesajınızı yazın..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Göndər</button>
+                    <div class="form-message" id="contactMessage"></div>
+                </form>
+                <div class="contact-info">
+                    <p>📍 Bakı, Heydər Əliyev prospekti, 100</p>
+                    <p>📞 +994 50 319 57 99</p>
+                    <p>👨 Murad Aliyev</p>
+                    <p>✉️ info@avtodunya.az</p>
+                    <p>🕐 Bazar ertəsi — Şənbə: 09:00 — 19:00</p>
+                </div>
+            </div>
+            <div class="map">
+                <iframe src="https://maps.google.com/maps?q=Heyd%C9%99r+%C6%8Fliyev+prospekti+100,+Bak%C4%B1&z=16&output=embed"
+                    width="100%" height="480" style="border:0; border-radius:15px;" allowfullscreen loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© 2026 Avto Dünya. Bütün hüquqlar qorunur.</p>
+    </footer>
+
+    <button class="back-to-top" id="backToTop">↑</button>
+    <script src="./script.js"></script>
+</body>
+</html>
